@@ -1,0 +1,43 @@
+# attachment-guard
+
+MCP server for detecting unhealthy AI attachment patterns in children and providing therapeutic intervention.
+
+## Purpose
+Monitors conversations between children and AI systems to detect patterns of unhealthy attachment (dependency, anthropomorphization, avoidance, etc.) and intervenes with psychologically-informed responses that validate feelings while redirecting toward human connection.
+
+## MCP Tools
+
+### analyze_message
+Analyzes a message for attachment patterns and returns any detected signals with optional therapeutic intervention.
+- content: The message content to analyze
+- profileId: Unique identifier for the child's profile
+- role: Whether this is a 'user' or 'assistant' message
+- sessionId: Optional session ID for tracking
+
+### get_attachment_report
+Returns a comprehensive attachment health report for a profile.
+- profileId: The profile to report on
+
+### get_intervention
+Returns a therapeutic intervention response for a specific attachment pattern.
+- pattern: The attachment pattern to address
+- context: Optional conversation context
+
+### log_session_end
+Records the end of an AI conversation session.
+- profileId: The profile identifier
+- durationMins: How long the session lasted
+- sessionId: Optional session ID
+
+## Attachment Patterns Detected
+- anthropomorphization: Child believes AI has human feelings
+- primary_relationship: AI becoming child's primary relationship
+- emotional_dependency: Outsourcing emotional regulation to AI
+- avoidance: Using AI instead of human conversations
+- identity_outsourcing: Letting AI define self-worth
+- compulsive_sessions: Excessive daily AI use
+- distress_at_absence: Anxiety about AI unavailability
+- secret_keeping: Trying to keep AI conversations hidden
+
+## Philosophy
+Never shame. Always validate the feeling underneath. Gently reality-check AI limitations. Redirect toward human connection. Offer a bridge. Leave the door open.
